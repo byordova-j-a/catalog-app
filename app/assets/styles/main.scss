@@ -1,0 +1,16 @@
+@use 'sass:math';
+$desktop-breakpoint: 'screen and (orientation: landscape)';
+$mobile-breakpoint: 'screen and (orientation: portrait)';
+$white: '#FFFFFF';
+$red: '#FF0000';
+$black: '#000000';
+$dark-grey: '#6F6F6F';
+$grey: '#F5F5F5';
+
+@function get-desktop-size($size) {
+  @return calc(math.round(calc($size / 14.4) * 1vw * 1000) / 1000);
+}
+
+@function get-mobile-size($size) {
+  @return calc(math.round(calc($size / 3.6) * 1vw * 1000) / 1000);
+}
